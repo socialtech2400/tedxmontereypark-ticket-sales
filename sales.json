@@ -1,9 +1,9 @@
 {
-  "sold": 30,
+  "sold": 31,
   "earlyBird": 25,
   "student": 0,
   "senior": 0,
-  "resident": 0,
+  "resident": 1,
   "nonprofit": 1,
-  "checkedAt": "2026-12-31T09:03:01.600Z"
+  "checkedAt": "2027-01-01T09:00:56.229Z"
 }
